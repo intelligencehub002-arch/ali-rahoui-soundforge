@@ -1,0 +1,6 @@
+{
+  "name": "SoundForge",
+  "description": "A web-based 2D music creation dashboard for layering beats, playing virtual instruments, and recording tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
